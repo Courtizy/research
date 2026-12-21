@@ -3,12 +3,12 @@
  "frozen_on": "2026-11-22",
  "engine": "valuation 0.11.1 + unreleased @ e433284",
  "log_intact": true,
- "forecasts": 14,
- "companies": 14,
+ "forecasts": 17,
+ "companies": 17,
  "first_filed": "2026-11-23",
- "last_filed": "2026-12-14",
- "last_hash": "4fc63d28d7c7f0be0c15e236ff3c92dd55b22ddad91a9f2e3bc69cad549aa6d1",
+ "last_filed": "2026-12-17",
+ "last_hash": "b049841d7276c88cdf1b0619874dfebf6812652203d68fcecae2e8bdfbc152f0",
  "scored": [],
  "universe": 1051,
- "checked_at": "2026-12-15T10:07:41+00:00"
+ "checked_at": "2026-12-21T21:06:22+00:00"
 }
